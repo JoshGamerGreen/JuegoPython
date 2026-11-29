@@ -1,0 +1,22 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Puntajes generados en tiempo de ejecución
+puntajes.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (por el script generar_imagenes.py)
+__pycache__/
+*.pyc
+.venv/
+venv/

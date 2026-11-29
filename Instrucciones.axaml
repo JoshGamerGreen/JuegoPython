@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="JuegoPython.Instrucciones"
+        Title="Instrucciones" Width="650" Height="500"
+        WindowStartupLocation="CenterOwner" Background="#1e1e2e">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="20">
+    <TextBlock Grid.Row="0" Text="📖 Instrucciones de PyQuest" FontSize="24"
+               FontWeight="Bold" Foreground="#89b4fa"/>
+    <ScrollViewer Grid.Row="1" Margin="0,15">
+      <TextBlock Foreground="#cdd6f4" TextWrapping="Wrap" FontSize="14" LineHeight="24">
+1. El juego consta de 20 preguntas sobre Python.
+2. Cada respuesta correcta vale 5 puntos.
+3. Tienes 20 segundos por pregunta.
+4. Si el tiempo se agota, cuenta como incorrecta.
+5. Recibirás retroalimentación inmediata con la respuesta correcta.
+6. Al final verás tu puntaje, porcentaje y nivel:
+   🥉 Básico: menos de 50%
+   🥈 Intermedio: 50% a 74%
+   🥇 Avanzado: 75% a 89%
+   🏆 Maestro: 90% o más
+      </TextBlock>
+    </ScrollViewer>
+    <Button Grid.Row="2" Content="Cerrar" Width="120" HorizontalAlignment="Center"
+            Background="#89b4fa" Foreground="#1e1e2e" Click="Cerrar_Click"/>
+  </Grid>
+</Window>

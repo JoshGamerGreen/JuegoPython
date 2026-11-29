@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:JuegoPython"
+        x:Class="JuegoPython.Puntajes"
+        x:DataType="local:FilaPuntaje"
+        Title="Puntajes" Width="750" Height="500"
+        WindowStartupLocation="CenterOwner" Background="#1e1e2e">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="20">
+    <TextBlock Grid.Row="0" Text="🏆 Mejores Puntajes" FontSize="24"
+               FontWeight="Bold" Foreground="#f9e2af"/>
+    <DataGrid x:Name="dgPuntajes" Grid.Row="1" Margin="0,15" IsReadOnly="True"
+              AutoGenerateColumns="False" GridLinesVisibility="Horizontal">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="#" Binding="{Binding Indice}" Width="50"/>
+        <DataGridTextColumn Header="Jugador" Binding="{Binding Nombre}" Width="*"/>
+        <DataGridTextColumn Header="Puntos" Binding="{Binding Puntos}" Width="80"/>
+        <DataGridTextColumn Header="Aciertos" Binding="{Binding AciertosTexto}" Width="100"/>
+        <DataGridTextColumn Header="Nivel" Binding="{Binding Nivel}" Width="120"/>
+        <DataGridTextColumn Header="Fecha" Binding="{Binding Fecha}" Width="150"/>
+      </DataGrid.Columns>
+    </DataGrid>
+    <Button Grid.Row="2" Content="Cerrar" Width="120" HorizontalAlignment="Center"
+            Background="#f9e2af" Foreground="#1e1e2e" Click="Cerrar_Click"/>
+  </Grid>
+</Window>

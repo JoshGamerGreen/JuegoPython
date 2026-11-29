@@ -1,0 +1,43 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="JuegoPython.VentanaBienvenida"
+        Title="PyQuest - Bienvenida" Width="800" Height="620"
+        WindowStartupLocation="CenterScreen"
+        Background="#1e1e2e">
+  <Grid RowDefinitions="Auto,*,Auto">
+    <Border Grid.Row="0" Background="#89b4fa" Padding="10">
+      <TextBlock Text="🐍 PyQuest — Aprende Python Jugando"
+                 FontSize="26" FontWeight="Bold"
+                 HorizontalAlignment="Center" Foreground="#1e1e2e"/>
+    </Border>
+
+    <StackPanel Grid.Row="1" VerticalAlignment="Center" Spacing="14" HorizontalAlignment="Center">
+      <Image x:Name="imgLogo" Width="160" Height="160" Stretch="Uniform"/>
+      <TextBlock Text="PyQuest" FontSize="42" FontWeight="Bold"
+                 Foreground="#89b4fa" HorizontalAlignment="Center"/>
+      <TextBlock Text="Juego Educativo de Programación Python"
+                 FontSize="16" Foreground="#cdd6f4" HorizontalAlignment="Center"/>
+
+      <Border Background="#313244" CornerRadius="8" Padding="16,10" Margin="0,10,0,0">
+        <StackPanel Spacing="4">
+          <TextBlock Text="👨‍💻 Estudiantes" FontWeight="Bold" FontSize="14"
+                     Foreground="#89b4fa" HorizontalAlignment="Center"/>
+          <TextBlock x:Name="txtEstudiante" FontSize="14" Foreground="#cdd6f4"
+                     HorizontalAlignment="Center" TextAlignment="Center" LineHeight="22"/>
+        </StackPanel>
+      </Border>
+
+      <StackPanel Orientation="Horizontal" Spacing="30" HorizontalAlignment="Center" Margin="0,15,0,0">
+        <Button x:Name="btnIniciar" Content="▶ Iniciar" Width="140" Height="45"
+                Background="#a6e3a1" Foreground="#1e1e2e" FontWeight="Bold"/>
+        <Button x:Name="btnSalir" Content="✖ Salir" Width="140" Height="45"
+                Background="#f38ba8" Foreground="#1e1e2e" FontWeight="Bold"/>
+      </StackPanel>
+    </StackPanel>
+
+    <Border Grid.Row="2" Background="#313244" Padding="8">
+      <TextBlock Text="Proyecto Final — Curso de C#" Foreground="#a6adc8"
+                 HorizontalAlignment="Center" FontSize="12"/>
+    </Border>
+  </Grid>
+</Window>
