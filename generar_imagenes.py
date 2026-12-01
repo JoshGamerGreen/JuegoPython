@@ -28,10 +28,10 @@ def crear(nombre, texto, color_fondo, color_texto=(255,255,255), size=(512,512))
     img.save(os.path.join(BASE, nombre))
     print(f"✅ {nombre}")
 
-crear("logo.png", "PyQuest", (137,180,250), (30,30,46), (400,400))
-crear("fondo_menu.png", "PyQuest", (49,50,68), (137,180,250), (1200,800))
+crear("logoPyQuest.png", "PyQuest", (137,180,250), (30,30,46), (600,600))
+crear("fondo_del_menu.png", "PyQuest", (49,50,68), (137,180,250), (1200,800))
 crear("fondo_juego.png", "", (30,30,46), size=(1200,800))
-crear("personaje.png", "Py", (166,227,161), (30,30,46), (256,256))
+crear("personaje_trivia.png", "Py", (166,227,161), (30,30,46), (256,256))
 crear("correcto.png", "OK", (166,227,161), (30,30,46), (256,256))
 crear("incorrecto.png", "X", (243,139,168), (30,30,46), (256,256))
 

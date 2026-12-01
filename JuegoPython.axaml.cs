@@ -38,7 +38,7 @@ public partial class JuegoPythonWindow : Window
         btnSalirJuego.Click += BtnSalirJuego_Click;
         try
         {
-            var uri = new Uri("avares://JuegoPython/imagenes/personaje.png");
+            var uri = new Uri("avares://JuegoPython/imagenes/personaje_trivia.png");
             imgPersonaje.Source = new Bitmap(AssetLoader.Open(uri));
         }
         catch { }

@@ -27,7 +27,7 @@ public partial class VentanaBienvenida : Window
 
         try
         {
-            var uri = new Uri("avares://JuegoPython/imagenes/logo.png");
+            var uri = new Uri("avares://JuegoPython/imagenes/logoPyQuest.png");
             imgLogo.Source = new Bitmap(AssetLoader.Open(uri));
         }
         catch { imgLogo.Source = null; }

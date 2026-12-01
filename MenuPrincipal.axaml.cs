@@ -12,7 +12,7 @@ public partial class MenuPrincipal : Window
         InitializeComponent();
         try
         {
-            var uri = new Uri("avares://JuegoPython/imagenes/fondo_menu.png");
+            var uri = new Uri("avares://JuegoPython/imagenes/fondo_del_menu.png");
             imgFondo.Source = new Bitmap(AssetLoader.Open(uri));
         }
         catch { }
